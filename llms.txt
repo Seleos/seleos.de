@@ -1,8 +1,8 @@
 # Seleos GmbH
 
-sol> Seleos ist ein kleines Senior-Engineering-Team aus Berlin, das Software für den Mittelstand entwickelt, modernisiert und absichert – direkt von den Entwicklern, die sie bauen. Zusammenarbeit vor Ort in Berlin oder remote in Deutschland, Österreich und der Schweiz.
+> Seleos ist ein kleines Senior-Engineering-Team aus Berlin, das Software für den Mittelstand entwickelt, modernisiert und absichert – direkt von den Entwicklern, die sie bauen. Zusammenarbeit vor Ort in Berlin oder remote in Deutschland, Österreich und der Schweiz.
 
-Seleos richtet sich vor allem an mittelständische Unternehmen ohne große eigene IT-Abteilung. Zwei erfahrene Entwickler sind feste Ansprechpartner vom ersten Gespräch bis zum Betrieb: Wer das Problem analysiert, setzt die Lösung auch um – ohne Vertriebs- und Projektleitungs-Overhead. KI-Werkzeuge dienen als Produktivitätshebel; Architekturentscheidungen, Qualitätssicherung und Freigaben verantworten die Entwickler.
+Seleos richtet sich vor allem an mittelständische Unternehmen ohne große eigene IT-Abteilung. Zwei erfahrene Entwickler sind feste Ansprechpartner vom ersten Gespräch bis zum Betrieb, beginnend mit der gemeinsamen Erhebung der Anforderungen: Wer das Problem analysiert, setzt die Lösung auch um – ohne Vertriebs- und Projektleitungs-Overhead. KI-Werkzeuge dienen als Produktivitätshebel; Architekturentscheidungen, Qualitätssicherung und Freigaben verantworten die Entwickler.
 
 ## Typische Ausgangslagen
 
