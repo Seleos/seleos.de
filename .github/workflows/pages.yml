@@ -42,6 +42,7 @@ jobs:
             --exclude '/.idea/' \
             --exclude '/.claude/' \
             --exclude '/scripts/' \
+            --exclude '/design/' \
             --exclude '/node_modules/' \
             --exclude '*.md' \
             --exclude '/package.json' \
@@ -53,6 +54,7 @@ jobs:
             --exclude '/.htaccess' \
             ./ _site/
           test ! -e _site/scripts
+          test ! -e _site/design
           test -f _site/index.html
           test -f _site/.well-known/security.txt
           test -f _site/assets/styles/site.min.css
